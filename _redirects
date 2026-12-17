@@ -1,0 +1,10 @@
+# Netlify-compatible redirects · The Beatles Show SEO migration
+# Hosting distinto de Netlify: traducir estas reglas a 301 del servidor/CDN.
+https://www.the-beatles-show.com/* https://the-beatles-show.com/:splat 301!
+https://the-beatles-show.com/index.html /welcome 301!
+/home /welcome 301!
+/events /tour-dates 301!
+/contact /contact-us 301!
+/work /work-with-us 301!
+/guestbook/guestbooks/1565/comments /guestbook 301!
+/guestbook/guestbooks/1565/comments/new /guestbook 301!

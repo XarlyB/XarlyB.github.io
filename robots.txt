@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /viewer
+Disallow: /thanks
+
+Sitemap: https://the-beatles-show.com/sitemap.xml
